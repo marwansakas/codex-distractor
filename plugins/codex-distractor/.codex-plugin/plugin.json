@@ -1,0 +1,11 @@
+{
+  "name": "codex-distractor",
+  "version": "1.0.0",
+  "description": "Switch to a chosen Windows window during work and get independent desktop and phone alerts.",
+  "interface": {
+    "displayName": "Codex Distractor",
+    "shortDescription": "Switch windows and receive completion alerts",
+    "category": "Productivity",
+    "brandColor": "#12665B"
+  }
+}

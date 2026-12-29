@@ -1,0 +1,8 @@
+**/bin/
+**/obj/
+.test*/
+*.zip
+*.user
+*.png
+/dist/
+

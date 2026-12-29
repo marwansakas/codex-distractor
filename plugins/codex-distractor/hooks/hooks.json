@@ -1,0 +1,48 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe -NoLogo -NoProfile -NonInteractive -Command \"[Console]::In.ReadToEnd() | & (Join-Path ([Environment]::GetEnvironmentVariable('PLUGIN_ROOT')) 'bin\\Distractor.exe') hook | Out-Null\"",
+            "timeout": 8
+          }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe -NoLogo -NoProfile -NonInteractive -Command \"[Console]::In.ReadToEnd() | & (Join-Path ([Environment]::GetEnvironmentVariable('PLUGIN_ROOT')) 'bin\\Distractor.exe') hook | Out-Null\"",
+            "timeout": 8
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe -NoLogo -NoProfile -NonInteractive -Command \"[Console]::In.ReadToEnd() | & (Join-Path ([Environment]::GetEnvironmentVariable('PLUGIN_ROOT')) 'bin\\Distractor.exe') hook | Out-Null\"",
+            "timeout": 8
+          }
+        ]
+      }
+    ],
+    "Interrupt": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe -NoLogo -NoProfile -NonInteractive -Command \"[Console]::In.ReadToEnd() | & (Join-Path ([Environment]::GetEnvironmentVariable('PLUGIN_ROOT')) 'bin\\Distractor.exe') hook | Out-Null\"",
+            "timeout": 3
+          }
+        ]
+      }
+    ]
+  }
+}

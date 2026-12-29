@@ -1,0 +1,20 @@
+{
+  "name": "distractor-local",
+  "interface": {
+    "displayName": "Distractor for Windows"
+  },
+  "plugins": [
+    {
+      "name": "codex-distractor",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex-distractor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
